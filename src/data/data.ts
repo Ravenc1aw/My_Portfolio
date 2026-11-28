@@ -23,7 +23,7 @@ export const profile = {
   focus: "Full-stack, web apps and UI",
   portraits: [
     { src: "/portrait.webp", alt: "Illustrated portrait of Elvis Kibet" },
-    { src: "", alt: "Alternate portrait of Elvis Kibet" },
+    { src: "/portrait-alt.webp", alt: "Alternate portrait of Elvis Kibet" },
   ],
     bio: [
     "I'm a Full Stack Developer who builds web apps from the interface people click on to the server and database behind it.",
