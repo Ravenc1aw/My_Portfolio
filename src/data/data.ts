@@ -91,11 +91,13 @@ export const projects: Project[] = [
     liveUrl: "https://fitfam-gym-two.vercel.app/",
   },
   {
-    title: "Project Four",
-    type: "",
-    year: "",
-    description: "",
+    title: "AIC Embakasi Village",
+    type: "Website",
+    year: "2026",
+    description: "A website for a church community, with ministries, events and Sunday sermons linked to YouTube.",
+    image: "/aic-embakasi.webp",
     detailsUrl: "#",
+    liveUrl: "https://aic-embakasi.vercel.app/",
   },
 ];
 
