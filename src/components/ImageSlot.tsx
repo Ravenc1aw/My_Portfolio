@@ -25,7 +25,7 @@ export default function ImageSlot({ src, alt, ratio = "16/10", cut = false, clas
               "repeating-linear-gradient(135deg, rgb(18 24 41 / 0.06) 0 8px, transparent 8px 16px)",
           }}
         >
-          Image goes here
+          Coming Soon
         </div>
       )}
     </div>

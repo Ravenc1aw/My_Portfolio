@@ -92,9 +92,9 @@ export const projects: Project[] = [
   },
   {
     title: "Project Four",
-    type: "Dashboard",
-    year: "2025",
-    description: "One or two sentences about what it does and who it is for.",
+    type: "",
+    year: "",
+    description: "",
     detailsUrl: "#",
   },
 ];
