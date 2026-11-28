@@ -1,10 +1,13 @@
 export type Project = {
+  slug: string;        // used in the page address: /project/<slug>
   title: string;
   type: string;
   year: string;
-  description: string;
+  description: string; // short text on the project card
+  overview: string;    // longer text on the details page
+  stack: string[];     // tags on the details page
   image?: string;
-  detailsUrl: string;
+  gallery?: string[];  // optional extra screenshots on the details page
   liveUrl?: string;
 };
 
@@ -25,7 +28,7 @@ export const profile = {
     { src: "/portrait.webp", alt: "Illustrated portrait of Elvis Kibet" },
     { src: "/portrait-alt.webp", alt: "Alternate portrait of Elvis Kibet" },
   ],
-    bio: [
+  bio: [
     "I'm a Full Stack Developer who builds web apps from the interface people click on to the server and database behind it.",
     "I care about clean code, clear design and products that are simple to use.",
   ],
@@ -36,67 +39,80 @@ export const currentRole = {
   place: "The Cooperative University of Kenya",
 };
 
-
 export const aboutCards = [
   { label: "Role", value: "Full Stack Developer" },
   { label: "Based in", value: "Nairobi, Kenya" },
   { label: "Works across", value: "Frontend, backend and design" },
-  { label: "Currently", value: "Software Development" },
+  { label: "Currently", value: "Software & Web Development" },
 ];
 
 export const skillGroups: SkillGroup[] = [
   {
     category: "Build",
     title: "Full-stack development",
-    description: "Web apps built end to end, from the interface people click on to the server and database behind it.",
+    description:
+      "Web apps built end to end, from the interface people click on to the server and database behind it.",
     skills: [
-      "TypeScript", "JavaScript", "React", "Next.js", "Tailwind", "HTML", "CSS", "Python",
-      "Node.js", "PHP", "Laravel", "Filament", "Java", "PostgreSQL", "MongoDB", "MySQL", "Express",
+      "TypeScript", "JavaScript", "React", "Next.js", "Tailwind", "HTML", "CSS",
+      "Node.js", "PHP", "Laravel", "Filament", "Java", "PostgreSQL",
     ],
   },
   {
     category: "Tools",
     title: "Cloud & tools",
     description: "The tooling used to ship and maintain products.",
-    skills: ["Git", "GitHub", "Docker", "Vercel", "Render", "Railway", "Vite", "Supabase"],
+    skills: ["Git", "GitHub", "Docker", "Vercel", "Render"],
   },
 ];
 
 export const projects: Project[] = [
   {
+    slug: "hues-drip",
     title: "Hues Drip",
     type: "E-commerce",
     year: "2026",
-    description: "A clothing store for ladies, gents and unisex wear, with a full merchandise catalogue.",
+    description:
+      "A clothing store for ladies, gents and unisex wear, with a full merchandise catalogue.",
+    overview:
+      "Hues Drip is a fashion brand dedicated to bringing style, confidence, and individuality to every wardrobe. Offering a unique collection of branded clothing for men, women, and unisex fashion lovers, Hues Drip has everything from stylish headwear and trendy tops to fashionable bottoms. Whether you're going for a casual everyday look or making a bold fashion statement, Hues Drip has the perfect drip to match your style.",
+    stack: ["Next.js", "TypeScript", "Tailwind"],
     image: "/hues-drip.webp",
-    detailsUrl: "#",
     liveUrl: "https://hues-drip.vercel.app/",
   },
   {
+    slug: "urban-beauty-spa",
     title: "Urban Beauty Spa",
     type: "Website",
     year: "2026",
-    description: "A website for a nail and beauty spa, with services, booking and a gallery of the work.",
+    description:
+      "A website for a nail and beauty spa, with services, booking and a gallery of the work.",
+    overview: "Urban Beauty Spa is your go-to destination for relaxation, self-care, and beautiful nails. Specializing in professional manicure and pedicure services, Urban Beauty Spa is dedicated to keeping your hands and feet looking fresh, elegant, and well-groomed. Whether you're looking for a simple, clean finish or a stylish nail transformation, enjoy a pampering experience that leaves you feeling refreshed and confident.",
+    stack: ["React", "Tailwind"],
     image: "/urban-beauty-spa.webp",
-    detailsUrl: "#",
-    liveUrl: "http://nail-booking-front-end.vercel.app/",
+    liveUrl: "https://nail-booking-front-end.vercel.app/",
   },
   {
+    slug: "fit-fam",
     title: "Fit Fam Gym & Fitness",
     type: "Website",
     year: "2026",
-    description: "A website for a gym and fitness centre, with programs, a photo gallery and membership plans.",
+    description:
+      "A website for a gym and fitness centre, with programs, a photo gallery and membership plans.",
+    overview: "Fit Fam Gym & Fitness is a fitness destination dedicated to helping individuals achieve their health and wellness goals. Whether you're looking to build strength, improve endurance, lose weight, or maintain a healthy lifestyle, Fit Fam provides an environment that motivates you to push your limits and become your best self. With a focus on fitness, consistency, and community, Fit Fam is where your fitness journey gets stronger.",
+    stack: ["React", "Tailwind"],
     image: "/fit-fam.webp",
-    detailsUrl: "#",
     liveUrl: "https://fitfam-gym-two.vercel.app/",
   },
   {
+    slug: "aic-embakasi",
     title: "AIC Embakasi Village",
     type: "Website",
     year: "2026",
-    description: "A website for a church community, with ministries, events and Sunday sermons linked to YouTube.",
+    description:
+      "A website for a church community, with ministries, events and Sunday sermons linked to YouTube.",
+    overview: "AIC Church Embakasi is a welcoming place of worship dedicated to spreading the love of Christ, nurturing spiritual growth, and building a strong community of faith. Through inspiring sermons, heartfelt worship, prayer, and fellowship, the church provides a place where individuals and families can grow closer to God, find encouragement, and connect with one another in a supportive Christian environment.",
+    stack: ["React", "Tailwind"],
     image: "/aic-embakasi.webp",
-    detailsUrl: "#",
     liveUrl: "https://aic-embakasi.vercel.app/",
   },
 ];
@@ -104,9 +120,13 @@ export const projects: Project[] = [
 export const contact = {
   availability: "I'm open to projects, collaborations and internships.",
   links: [
-    { label: "Email", text: "kibetelvis453@gmail.com", href: "https://mail.google.com/mail/?view=cm&fs=1&to=kibetelvis453@gmail.com" },
-    { label: "GitHub", text: "github.com/Ravenc1aw", href: "https://github.com/Ravenc1aw/" },
-    { label: "LinkedIn", text: "linkedin.com/in/elvis-kibet", href: "https://linkedin.com/in/elvis-kibet" },
+    {
+      label: "Email",
+      text: "kibetelvis453@gmail.com",
+      href: "https://mail.google.com/mail/?view=cm&fs=1&to=kibetelvis453@gmail.com",
+    },
+    { label: "GitHub", text: "github.com/Ravenc1aw", href: "https://github.com/Ravenc1aw" },
+    { label: "LinkedIn", text: "linkedin.com/in/elvis-kibet", href: "https://www.linkedin.com/in/elvis-kibet" },
     { label: "WhatsApp", text: "+254 729 696 006", href: "https://wa.me/254729696006" },
   ],
 };

@@ -1,12 +1,9 @@
+import { Link } from "react-router-dom";
 import { motion, useReducedMotion } from "framer-motion";
 import { FiArrowUpRight } from "react-icons/fi";
 import ImageSlot from "./ImageSlot";
 import SectionHeading from "./SectionHeading";
 import { projects } from "../data/data";
-
-// Open real web links in a new tab
-const ext = (href: string) =>
-  href.startsWith("http") ? { target: "_blank", rel: "noreferrer" } : {};
 
 export default function Projects() {
   const reduce = useReducedMotion();
@@ -20,7 +17,7 @@ export default function Projects() {
         <div className="grid gap-x-9 gap-y-[60px] md:grid-cols-2">
           {projects.map((p, i) => (
             <motion.article
-              key={p.title}
+              key={p.slug}
               className="group"
               initial={reduce ? false : { opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -38,17 +35,17 @@ export default function Projects() {
               <p className="mt-3 max-w-[660px] text-lg leading-[30px] text-muted">{p.description}</p>
 
               <div className="mt-6 flex flex-wrap gap-3">
-                <a
-                  href={p.detailsUrl}
-                  {...ext(p.detailsUrl)}
+                <Link
+                  to={`/project/${p.slug}`}
                   className="cut-sm inline-flex h-[55px] items-center gap-2.5 bg-teal px-6 text-base font-medium uppercase tracking-[0.08em] text-white transition-colors hover:bg-navy"
                 >
                   Details <FiArrowUpRight />
-                </a>
+                </Link>
                 {p.liveUrl && (
                   <a
                     href={p.liveUrl}
-                    {...ext(p.liveUrl)}
+                    target="_blank"
+                    rel="noreferrer"
                     className="cut-sm inline-flex h-[55px] items-center gap-2.5 px-6 text-base font-medium uppercase tracking-[0.08em] text-teal shadow-[inset_0_0_0_1px_var(--color-teal)] transition-colors hover:bg-teal hover:text-white"
                   >
                     Live site <FiArrowUpRight />
