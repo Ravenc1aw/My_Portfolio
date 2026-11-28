@@ -7,6 +7,10 @@ type Props = {
   className?: string;
 };
 
+// Adds the site's base path (e.g. /My_Portfolio/) to local image paths
+const asset = (p: string) =>
+  p.startsWith("http") ? p : import.meta.env.BASE_URL + p.replace(/^\//, "");
+
 export default function ImageSlot({ src, alt, ratio = "16/10", cut = false, className = "" }: Props) {
   return (
     <div
@@ -14,7 +18,7 @@ export default function ImageSlot({ src, alt, ratio = "16/10", cut = false, clas
       style={{ aspectRatio: ratio }}
     >
       {src ? (
-        <img src={src} alt={alt} className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" />
+        <img src={asset(src)} alt={alt} className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" />
       ) : (
         <div
           role="img"
