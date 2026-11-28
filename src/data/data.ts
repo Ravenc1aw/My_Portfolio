@@ -33,15 +33,15 @@ export const profile = {
 
 export const currentRole = {
   title: "Full Stack Developer",
-  place: "Your company or institution",
+  place: "The Cooperative University of Kenya",
 };
 
 
 export const aboutCards = [
   { label: "Role", value: "Full Stack Developer" },
-  { label: "Based in", value: "Your City, Country" },
+  { label: "Based in", value: "Nairobi, Kenya" },
   { label: "Works across", value: "Frontend, backend and design" },
-  { label: "Currently", value: "Your current focus" },
+  { label: "Currently", value: "Software Development" },
 ];
 
 export const skillGroups: SkillGroup[] = [
