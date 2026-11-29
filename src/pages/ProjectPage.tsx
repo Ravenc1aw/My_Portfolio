@@ -2,6 +2,7 @@ import { Link, Navigate, useParams } from "react-router-dom";
 import { FiArrowLeft, FiArrowUpRight } from "react-icons/fi";
 import ImageSlot from "../components/ImageSlot";
 import Footer from "../components/Footer";
+import StatusBadge from "../components/StatusBadge";
 import { profile, projects } from "../data/data";
 
 export default function ProjectPage() {
@@ -39,9 +40,10 @@ export default function ProjectPage() {
         {/* Intro */}
         <main className="relative mx-auto grid max-w-[1420px] items-center gap-12 px-6 pb-24 pt-16 lg:grid-cols-[1fr_646px] lg:gap-32 lg:pb-[120px] lg:pt-[140px]">
           <div>
-            <div className="flex items-center gap-3.5 text-sm font-medium uppercase tracking-[0.12em] text-teal">
+            <div className="flex flex-wrap items-center gap-3.5 text-sm font-medium uppercase tracking-[0.12em] text-teal">
               <span className="h-px w-9 bg-teal" />
               {eyebrow}
+              {p.status === "in-progress" && <StatusBadge />}
             </div>
 
             <h1 className="mt-7 font-display text-[clamp(72px,7vw,134px)] uppercase leading-[1.1] tracking-[-0.02em]">
@@ -99,9 +101,14 @@ export default function ProjectPage() {
           <div className="text-sm font-medium uppercase tracking-[0.12em] text-gold">Next project</div>
           <Link
             to={`/project/${next.slug}`}
-            className="mt-4 inline-flex items-center gap-4 font-display text-[clamp(48px,6vw,110px)] uppercase leading-none tracking-[-0.02em] transition-colors hover:text-gold"
+            className="mt-4 inline-flex flex-wrap items-center gap-x-4 gap-y-3 font-display text-[clamp(48px,6vw,110px)] uppercase leading-none tracking-[-0.02em] transition-colors hover:text-gold"
           >
             {next.title} <FiArrowUpRight className="text-[0.6em]" />
+            {next.status === "in-progress" && (
+              <span className="font-sans text-base tracking-normal">
+                <StatusBadge />
+              </span>
+            )}
           </Link>
         </div>
       </section>

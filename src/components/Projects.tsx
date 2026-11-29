@@ -4,6 +4,7 @@ import { FiArrowUpRight } from "react-icons/fi";
 import ImageSlot from "./ImageSlot";
 import SectionHeading from "./SectionHeading";
 import { projects } from "../data/data";
+import StatusBadge from "./StatusBadge";
 
 export default function Projects() {
   const reduce = useReducedMotion();
@@ -29,9 +30,12 @@ export default function Projects() {
               <div className="mt-[22px] text-sm font-medium uppercase tracking-[0.12em] text-teal">
                 {p.type} · {p.year}
               </div>
-              <h3 className="mt-2.5 font-display text-[40px] uppercase leading-[1.05] tracking-[-0.02em]">
-                {p.title}
-              </h3>
+              <div className="mt-2.5 flex flex-wrap items-center gap-x-4 gap-y-2">
+                <h3 className="font-display text-[40px] uppercase leading-[1.05] tracking-[-0.02em]">
+                  {p.title}
+                </h3>
+                {p.status === "in-progress" && <StatusBadge />}
+              </div>
               <p className="mt-3 max-w-[660px] text-lg leading-[30px] text-muted">{p.description}</p>
 
               <div className="mt-6 flex flex-wrap gap-3">

@@ -9,6 +9,8 @@ export type Project = {
   image?: string;
   gallery?: string[];  // optional extra screenshots on the details page
   liveUrl?: string;
+  status?: "in-progress";
+  
 };
 
 export type SkillGroup = {
@@ -78,6 +80,7 @@ export const projects: Project[] = [
     stack: ["Next.js", "TypeScript", "Tailwind"],
     image: "/hues-drip.webp",
     liveUrl: "https://hues-drip.vercel.app/",
+    status: "in-progress",
   },
   {
     slug: "urban-beauty-spa",
