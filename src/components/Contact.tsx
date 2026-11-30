@@ -11,7 +11,7 @@ export default function Contact() {
           <h2 className="font-display text-[clamp(64px,9vw,170px)] uppercase leading-[1.02] tracking-[-0.02em] lg:leading-[1.06]">
             Let’s
             <br />
-            work.
+            talk.
           </h2>
           <p className="mt-4 text-base leading-6 text-muted-dark lg:mt-9 lg:text-[22px] lg:leading-8">
             {contact.availability}
