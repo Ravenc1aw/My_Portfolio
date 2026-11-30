@@ -79,21 +79,8 @@ export const projects: Project[] = [
     stack: ["Next.js", "TypeScript", "Tailwind"],
     image: "/projects/hues-drip.webp",
     video: "/projects/hues-drip.mp4",
-    liveUrl: "https://hues-drip.vercel.app/",
+
     status: "in-progress",
-  },
-  {
-    slug: "urban-beauty-spa",
-    title: "Urban Beauty Spa",
-    type: "Website",
-    year: "2026",
-    description:
-      "A website for a nail and beauty spa, with services, booking and a gallery of the work.",
-    overview: "Urban Beauty Spa is your go-to destination for relaxation, self-care, and beautiful nails. Specializing in professional manicure and pedicure services, Urban Beauty Spa is dedicated to keeping your hands and feet looking fresh, elegant, and well-groomed. Whether you're looking for a simple, clean finish or a stylish nail transformation, enjoy a pampering experience that leaves you feeling refreshed and confident.",
-    stack: ["React", "Tailwind"],
-    image: "/urban-beauty-spa.webp",
-    video: "/projects/urban-beauty-spa.mp4",
-    liveUrl: "https://nail-booking-front-end.vercel.app/",
   },
   {
     slug: "fit-fam",
@@ -120,6 +107,19 @@ export const projects: Project[] = [
     image: "/aic-embakasi.webp",
     video: "/projects/aic-embakasi.mp4",
     liveUrl: "https://aic-embakasi.vercel.app/",
+  },
+  {
+    slug: "urban-beauty-spa",
+    title: "Urban Beauty Spa",
+    type: "Website",
+    year: "2025",
+    description:
+      "A website for a nail and beauty spa, with services, booking and a gallery of the work.",
+    overview: "Urban Beauty Spa is your go-to destination for relaxation, self-care, and beautiful nails. Specializing in professional manicure and pedicure services, Urban Beauty Spa is dedicated to keeping your hands and feet looking fresh, elegant, and well-groomed. Whether you're looking for a simple, clean finish or a stylish nail transformation, enjoy a pampering experience that leaves you feeling refreshed and confident.",
+    stack: ["React", "Tailwind"],
+    image: "/urban-beauty-spa.webp",
+    video: "/projects/urban-beauty-spa.mp4",
+    liveUrl: "https://nail-booking-front-end.vercel.app/",
   },
 ];
 
