@@ -5,8 +5,8 @@ import { profile } from "../data/data";
 
 const links = [
   { id: "about", label: "About" },
-  { id: "skills", label: "Skills" },
   { id: "projects", label: "Projects" },
+  { id: "skills", label: "Skills" },
 ];
 
 export default function Navbar() {

@@ -6,11 +6,11 @@ export type Project = {
   description: string; // short text on the project card
   overview: string;    // longer text on the details page
   stack: string[];     // tags on the details page
-  image?: string;
+  image?: string;      // placeholder shown before the video loads (and fallback)
+  video?: string;      // optional short demo video
   gallery?: string[];  // optional extra screenshots on the details page
   liveUrl?: string;
-  status?: "in-progress";
-  
+  status?: "in-progress"; // shows an "In progress" badge until you remove it
 };
 
 export type SkillGroup = {
@@ -28,7 +28,6 @@ export const profile = {
   focus: "Full-stack, web apps and UI",
   portraits: [
     { src: "/portrait.webp", alt: "Illustrated portrait of Elvis Kibet" },
-    { src: "/portrait-alt.webp", alt: "Alternate portrait of Elvis Kibet" },
   ],
   bio: [
     "I'm a Full Stack Developer who builds web apps from the interface people click on to the server and database behind it.",
@@ -78,7 +77,8 @@ export const projects: Project[] = [
     overview:
       "Hues Drip is a fashion brand dedicated to bringing style, confidence, and individuality to every wardrobe. Offering a unique collection of branded clothing for men, women, and unisex fashion lovers, Hues Drip has everything from stylish headwear and trendy tops to fashionable bottoms. Whether you're going for a casual everyday look or making a bold fashion statement, Hues Drip has the perfect drip to match your style.",
     stack: ["Next.js", "TypeScript", "Tailwind"],
-    image: "/hues-drip.webp",
+    image: "/projects/hues-drip.webp",
+    video: "/projects/hues-drip.mp4",
     liveUrl: "https://hues-drip.vercel.app/",
     status: "in-progress",
   },
@@ -92,6 +92,7 @@ export const projects: Project[] = [
     overview: "Urban Beauty Spa is your go-to destination for relaxation, self-care, and beautiful nails. Specializing in professional manicure and pedicure services, Urban Beauty Spa is dedicated to keeping your hands and feet looking fresh, elegant, and well-groomed. Whether you're looking for a simple, clean finish or a stylish nail transformation, enjoy a pampering experience that leaves you feeling refreshed and confident.",
     stack: ["React", "Tailwind"],
     image: "/urban-beauty-spa.webp",
+    video: "/projects/urban-beauty-spa.mp4",
     liveUrl: "https://nail-booking-front-end.vercel.app/",
   },
   {
@@ -104,6 +105,7 @@ export const projects: Project[] = [
     overview: "Fit Fam Gym & Fitness is a fitness destination dedicated to helping individuals achieve their health and wellness goals. Whether you're looking to build strength, improve endurance, lose weight, or maintain a healthy lifestyle, Fit Fam provides an environment that motivates you to push your limits and become your best self. With a focus on fitness, consistency, and community, Fit Fam is where your fitness journey gets stronger.",
     stack: ["React", "Tailwind"],
     image: "/fit-fam.webp",
+    video: "/projects/fit-fam.mp4",
     liveUrl: "https://fitfam-gym-two.vercel.app/",
   },
   {
@@ -116,6 +118,7 @@ export const projects: Project[] = [
     overview: "AIC Church Embakasi is a welcoming place of worship dedicated to spreading the love of Christ, nurturing spiritual growth, and building a strong community of faith. Through inspiring sermons, heartfelt worship, prayer, and fellowship, the church provides a place where individuals and families can grow closer to God, find encouragement, and connect with one another in a supportive Christian environment.",
     stack: ["React", "Tailwind"],
     image: "/aic-embakasi.webp",
+    video: "/projects/aic-embakasi.mp4",
     liveUrl: "https://aic-embakasi.vercel.app/",
   },
 ];

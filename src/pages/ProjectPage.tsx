@@ -1,6 +1,7 @@
 import { Link, Navigate, useParams } from "react-router-dom";
 import { FiArrowLeft, FiArrowUpRight } from "react-icons/fi";
 import ImageSlot from "../components/ImageSlot";
+import ProjectMedia from "../components/ProjectMedia";
 import Footer from "../components/Footer";
 import StatusBadge from "../components/StatusBadge";
 import { profile, projects } from "../data/data";
@@ -37,25 +38,41 @@ export default function ProjectPage() {
           </div>
         </header>
 
-        {/* Intro */}
-        <main className="relative mx-auto grid max-w-[1420px] items-center gap-12 px-6 pb-24 pt-16 lg:grid-cols-[1fr_646px] lg:gap-32 lg:pb-[120px] lg:pt-[140px]">
-          <div>
+        {/* Intro: on mobile the order is name, video, text. On desktop the video sits on the right. */}
+        <main className="relative mx-auto grid max-w-[1420px] gap-8 px-6 pb-24 pt-12 lg:grid-cols-[1fr_646px] lg:grid-rows-[auto_auto] lg:gap-x-32 lg:gap-y-0 lg:pb-[120px] lg:pt-[140px]">
+          {/* 1. Small line, badge and name */}
+          <div className="lg:col-start-1 lg:row-start-1">
             <div className="flex flex-wrap items-center gap-3.5 text-sm font-medium uppercase tracking-[0.12em] text-teal">
               <span className="h-px w-9 bg-teal" />
               {eyebrow}
               {p.status === "in-progress" && <StatusBadge />}
             </div>
 
-            <h1 className="mt-7 font-display text-[clamp(72px,7vw,134px)] uppercase leading-[1.1] tracking-[-0.02em]">
+            <h1 className="mt-6 font-display text-[clamp(72px,7vw,134px)] uppercase leading-[1.1] tracking-[-0.02em] lg:mt-7">
               {head}
               {tail && <span className="block text-teal">{tail}</span>}
             </h1>
+          </div>
 
-            <p className="mt-9 max-w-[640px] text-[22px] leading-[1.6] lg:text-[26px] lg:leading-[41px]">
+          {/* 2. Video (or image) */}
+          <div className="lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:self-center">
+            <ProjectMedia
+              video={p.video}
+              image={p.image}
+              alt={`${p.title} preview`}
+              ratio="646/339"
+              cut
+              controls
+            />
+          </div>
+
+          {/* 3. Overview, tags and button */}
+          <div className="lg:col-start-1 lg:row-start-2 lg:pt-9">
+            <p className="max-w-[640px] text-[18px] leading-[1.6] lg:text-[26px] lg:leading-[41px]">
               {p.overview}
             </p>
 
-            <ul className="mt-8 flex flex-wrap gap-2">
+            <ul className="mt-6 flex flex-wrap gap-2 lg:mt-8">
               {p.stack.map((t) => (
                 <li
                   key={t}
@@ -71,14 +88,12 @@ export default function ProjectPage() {
                 href={p.liveUrl}
                 target="_blank"
                 rel="noreferrer"
-                className="cut-sm mt-10 inline-flex h-[55px] items-center gap-2.5 bg-teal px-6 text-base font-medium uppercase tracking-[0.08em] text-white transition-colors hover:bg-navy"
+                className="cut-sm mt-8 inline-flex h-[55px] items-center gap-2.5 bg-teal px-6 text-base font-medium uppercase tracking-[0.08em] text-white transition-colors hover:bg-navy lg:mt-10"
               >
                 Live site <FiArrowUpRight />
               </a>
             )}
           </div>
-
-          <ImageSlot src={p.image} alt={`${p.title} preview`} ratio="646/339" cut />
         </main>
 
         {/* Optional extra screenshots */}

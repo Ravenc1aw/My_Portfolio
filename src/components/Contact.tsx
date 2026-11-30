@@ -4,19 +4,21 @@ import { contact } from "../data/data";
 
 export default function Contact() {
   return (
-    <section id="contact" className="relative overflow-hidden bg-navy py-24 text-white lg:pb-[160px] lg:pt-[180px]">
+    <section id="contact" className="relative overflow-hidden bg-navy py-14 text-white lg:pb-[160px] lg:pt-[180px]">
       <div className="topo text-white" />
-      <div className="relative mx-auto grid max-w-[1420px] items-center gap-14 px-6 lg:grid-cols-[1fr_652px]">
+      <div className="relative mx-auto grid max-w-[1420px] items-center gap-8 px-6 lg:grid-cols-[1fr_652px] lg:gap-14">
         <div>
-          <h2 className="font-display text-[clamp(96px,9vw,170px)] uppercase leading-[1.06] tracking-[-0.02em]">
+          <h2 className="font-display text-[clamp(64px,9vw,170px)] uppercase leading-[1.02] tracking-[-0.02em] lg:leading-[1.06]">
             Let’s
             <br />
             work.
           </h2>
-          <p className="mt-9 text-[22px] leading-8 text-muted-dark">{contact.availability}</p>
+          <p className="mt-4 text-base leading-6 text-muted-dark lg:mt-9 lg:text-[22px] lg:leading-8">
+            {contact.availability}
+          </p>
         </div>
 
-        <ul className="grid gap-[23px]">
+        <ul className="grid gap-3 lg:gap-[23px]">
           {contact.links.map((l) => (
             <li key={l.label}>
               <a
@@ -25,12 +27,14 @@ export default function Contact() {
                 rel="noreferrer"
                 className="group block"
               >
-                <CornerFrame className="flex h-[70px] items-center !px-[25px] !py-0 transition-colors group-hover:text-gold">
-                  <span className="w-[130px] shrink-0 text-sm font-medium uppercase tracking-[0.12em] text-gold sm:w-[168px]">
+                <CornerFrame className="flex min-h-[54px] items-center !px-4 !py-3 transition-colors group-hover:text-gold lg:h-[70px] lg:!px-[25px] lg:!py-0">
+                  <span className="w-[82px] shrink-0 text-[11px] font-medium uppercase tracking-[0.1em] text-gold sm:w-[130px] sm:text-sm lg:w-[168px] lg:tracking-[0.12em]">
                     {l.label}
                   </span>
-                  <span className="min-w-0 flex-1 truncate text-lg sm:text-[22px]">{l.text}</span>
-                  <FiArrowUpRight className="ml-3 shrink-0 text-xl" aria-hidden="true" />
+                  <span className="min-w-0 flex-1 break-words text-[15px] leading-5 lg:truncate lg:text-[22px]">
+                    {l.text}
+                  </span>
+                  <FiArrowUpRight className="ml-2 shrink-0 text-base lg:ml-3 lg:text-xl" aria-hidden="true" />
                 </CornerFrame>
               </a>
             </li>
