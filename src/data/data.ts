@@ -91,22 +91,9 @@ export const projects: Project[] = [
       "A website for a gym and fitness centre, with programs, a photo gallery and membership plans.",
     overview: "Fit Fam Gym & Fitness is a fitness destination dedicated to helping individuals achieve their health and wellness goals. Whether you're looking to build strength, improve endurance, lose weight, or maintain a healthy lifestyle, Fit Fam provides an environment that motivates you to push your limits and become your best self. With a focus on fitness, consistency, and community, Fit Fam is where your fitness journey gets stronger.",
     stack: ["React", "Tailwind"],
-    image: "/fit-fam.webp",
+    image: "/projects/fit-fam.webp",
     video: "/projects/fit-fam.mp4",
     liveUrl: "https://fitfam-gym-two.vercel.app/",
-  },
-  {
-    slug: "aic-embakasi",
-    title: "AIC Embakasi Village",
-    type: "Website",
-    year: "2026",
-    description:
-      "A website for a church community, with ministries, events and Sunday sermons linked to YouTube.",
-    overview: "AIC Church Embakasi is a welcoming place of worship dedicated to spreading the love of Christ, nurturing spiritual growth, and building a strong community of faith. Through inspiring sermons, heartfelt worship, prayer, and fellowship, the church provides a place where individuals and families can grow closer to God, find encouragement, and connect with one another in a supportive Christian environment.",
-    stack: ["React", "Tailwind"],
-    image: "/aic-embakasi.webp",
-    video: "/projects/aic-embakasi.mp4",
-    liveUrl: "https://aic-embakasi.vercel.app/",
   },
   {
     slug: "urban-beauty-spa",
@@ -117,10 +104,37 @@ export const projects: Project[] = [
       "A website for a nail and beauty spa, with services, booking and a gallery of the work.",
     overview: "Urban Beauty Spa is your go-to destination for relaxation, self-care, and beautiful nails. Specializing in professional manicure and pedicure services, Urban Beauty Spa is dedicated to keeping your hands and feet looking fresh, elegant, and well-groomed. Whether you're looking for a simple, clean finish or a stylish nail transformation, enjoy a pampering experience that leaves you feeling refreshed and confident.",
     stack: ["React", "Tailwind"],
-    image: "/urban-beauty-spa.webp",
+    image: "/projects/urban-beauty-spa.webp",
     video: "/projects/urban-beauty-spa.mp4",
     liveUrl: "https://nail-booking-front-end.vercel.app/",
   },
+    {
+    slug: "cloud-dental",
+    title: "Cloud Dental",
+    type: "Website",
+    year: "2026",
+    description:
+      "A website for a dental clinic, featuring dental services, appointment booking, oral health information and a gallery of smile transformations.",
+    overview: "**Cloud Dental** is dedicated to providing quality dental care and helping patients achieve healthy, confident smiles. With a focus on oral health, comfort, and patient satisfaction, Cloud Dental offers professional dental services in a welcoming and friendly environment. Whether it's routine dental check-ups, teeth cleaning, or other dental treatments, their goal is to make every smile healthier and brighter.",
+    stack: ["React", "Tailwind"],
+    image: "/projects/cloud-dental.webp",
+    video: "/projects/cloud-dental.mp4",
+    liveUrl: "https://cloud-dental.vercel.app/",
+  },
+  {
+    slug: "aic-embakasi",
+    title: "AIC Embakasi Village",
+    type: "Website",
+    year: "2026",
+    description:
+      "A website for a church community, with ministries, events and Sunday sermons linked to YouTube.",
+    overview: "AIC Church Embakasi is a welcoming place of worship dedicated to spreading the love of Christ, nurturing spiritual growth, and building a strong community of faith. Through inspiring sermons, heartfelt worship, prayer, and fellowship, the church provides a place where individuals and families can grow closer to God, find encouragement, and connect with one another in a supportive Christian environment.",
+    stack: ["React", "Tailwind"],
+    image: "/projects/aic-embakasi.webp",
+    video: "/projects/aic-embakasi.mp4",
+    liveUrl: "https://aic-embakasi.vercel.app/",
+  },
+
 ];
 
 export const contact = {
