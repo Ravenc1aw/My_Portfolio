@@ -79,7 +79,7 @@ export const projects: Project[] = [
     stack: ["Next.js", "TypeScript", "Tailwind"],
     image: "/projects/hues-drip.webp",
     video: "/projects/hues-drip.mp4",
-
+    liveUrl: "https://hues-drip.vercel.app",
     status: "in-progress",
   },
   {
