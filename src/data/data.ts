@@ -80,7 +80,6 @@ export const projects: Project[] = [
     image: "/projects/hues-drip.webp",
     video: "/projects/hues-drip.mp4",
     liveUrl: "https://hues-drip.vercel.app",
-    status: "in-progress",
   },
   {
     slug: "fit-fam",
