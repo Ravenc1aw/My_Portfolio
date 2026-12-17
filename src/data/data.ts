@@ -82,6 +82,17 @@ export const projects: Project[] = [
     liveUrl: "https://hues-drip.vercel.app",
   },
   {
+    slug: "gift-boutique",
+    title: "The Gift Boutique",
+    type: "E-commerce",
+    year: "2026",
+    description: "A gift shop for flowers, hampers, jewellery and more, with a searchable catalogue and a shopping cart.",
+    overview: "The Gift Boutique is a one-stop destination for thoughtful gifts that bring joy and delight to every occasion. From elegant flower arrangements and curated hampers to exquisite jewelry and personalized keepsakes, The Gift Boutique offers a wide range of options to help you express your love, appreciation, and celebration. Whether you're shopping for birthdays, anniversaries, holidays, or special milestones, The Gift Boutique ensures that every gift is chosen with care and delivered with love.",
+    stack: ["React", "TypeScript", "Tailwind"],
+    image: "/projects/gift-boutique.webp",
+    status: "in-progress",
+  },
+  {
     slug: "fit-fam",
     title: "Fit Fam Gym & Fitness",
     type: "Website",
